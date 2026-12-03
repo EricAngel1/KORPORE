@@ -1,0 +1,24 @@
+
+PostgreSQL stand-alone backend 16.2
+backend> 	 1: tablas_antes	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: tablas_antes = "0"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> 	 1: tablas_despues	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: tablas_despues = "17"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+backend> 	 1: contype	(typeid = 18, len = 1, typmod = -1, byval = t)
+	 2: count	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: contype = "f"	(typeid = 18, len = 1, typmod = -1, byval = t)
+	 2: count = "19"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: contype = "p"	(typeid = 18, len = 1, typmod = -1, byval = t)
+	 2: count = "17"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: contype = "u"	(typeid = 18, len = 1, typmod = -1, byval = t)
+	 2: count = "16"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+backend> 2026-12-01 22:42:22.465 CST [10] LOG:  checkpoint starting: shutdown immediate
+2026-12-01 22:42:22.465 CST [10] LOG:  checkpoint complete: wrote 105 buffers (0.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=102, longest=0.001 s, average=0.000 s; distance=559 kB, estimate=559 kB; lsn=0/1522BA0, redo lsn=0/1522BA0
