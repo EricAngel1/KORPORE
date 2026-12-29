@@ -16,7 +16,7 @@ import Button from '../../components/ui/Button';
 import FormField from '../../components/forms/FormField';
 import { colors, fontWeights, spacing, typography } from '../../theme';
 
-export default function LoginScreen() {
+export default function LoginScreen({ onLoginSuccess, onGoToRegister }) {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
 
@@ -61,7 +61,7 @@ export default function LoginScreen() {
           </View>
 
           <View style={styles.actions}>
-            <Button title="Entrar" variant="primary" onPress={() => {}} />
+            <Button title="Entrar" variant="primary" onPress={onLoginSuccess} />
             <Button
               title="¿Olvidaste tu contraseña?"
               variant="secondary"
@@ -74,11 +74,11 @@ export default function LoginScreen() {
           <Button
             title="Continuar con Google"
             variant="secondary"
-            onPress={() => {}}
+            onPress={onLoginSuccess}
           />
 
           <Pressable
-            onPress={() => {}}
+            onPress={onGoToRegister}
             accessibilityRole="link"
             style={({ pressed }) => [
               styles.registerLink,
